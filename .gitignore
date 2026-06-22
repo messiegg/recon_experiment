@@ -1,0 +1,39 @@
+# macOS metadata
+.DS_Store
+._*
+.AppleDouble/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Safe-delete staging folders
+_delete_staging/
+.__delete_staging/
+*delete_staging*/
+*deleting*stage*/
+
+# Training, inference, and validation outputs
+runs/
+**/runs/
+validate/results/
+**/predictions/
+**/checkpoints/
+**/logs/
+
+# Large generated medical-imaging/model artifacts
+*.ckpt
+*.h5
+*.hdf5
+*.mha
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+*.tar
+*.tar.gz
+*.zip

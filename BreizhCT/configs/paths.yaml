@@ -1,0 +1,3 @@
+breizhct_public_raw_root: "/18T/HRA/ct/data/synthrad2025_cbct/origin"
+breizhct_repo: "third_party/Synthrad2025_Task_2"
+gpu_ids: "0"

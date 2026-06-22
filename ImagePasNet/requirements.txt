@@ -1,0 +1,6 @@
+numpy
+torch
+SimpleITK
+pytest
+# Optional for SSIM in evaluation:
+# scikit-image
