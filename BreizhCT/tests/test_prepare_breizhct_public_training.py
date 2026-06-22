@@ -5,6 +5,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from tools.nnunet_compat import ensure_totalseg_nnunet_data_loader_alias, prepend_totalseg_nnunet_overlay
 from tools.prepare_breizhct_public_training import (
     discover_cases,

@@ -1,0 +1,5 @@
+official_repo: "/path/to/Synthrad2025_Task_2"
+official_weights_root: "/path/to/Task_2"
+data_root: "/path/to/SynthRAD2025_Task2_cases"
+output_root: "runs/official_inference"
+gpu: "0"
